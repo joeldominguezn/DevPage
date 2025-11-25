@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+@theme {
+    --background-image-home: url('/bg.svg');
+}
+@utility bg-homexl {
+    background-size: 50%
+}
